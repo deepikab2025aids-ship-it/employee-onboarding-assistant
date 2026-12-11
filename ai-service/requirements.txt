@@ -1,0 +1,6 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-dotenv==1.0.1
+pinecone==5.4.2
+groq==0.13.1
+sentence-transformers==3.3.1
